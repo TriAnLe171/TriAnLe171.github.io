@@ -1,14 +1,9 @@
 title: "Tri An Le"
-author: ""
-description: ""
-theme: minima
+description: "Computer Science Ph.D. student at the University of Houston"
 
-header_pages:
-  - publications.md
+# The site is hand-written HTML/CSS/JS (index.html, publications/, assets/index.html),
+# so no Jekyll theme is used. Keep raw working files out of the build.
+exclude:
   - projects.md
-  - cv.md
-
-minima:
-  social_links:
-    - { platform: github,  user_url: "https://github.com/TriAnLe171" }
-    - { platform: linkedin, user_url: "https://www.linkedin.com/in/trianle" }
+  - others.md
+  - README.md
